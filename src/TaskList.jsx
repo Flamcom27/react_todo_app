@@ -8,8 +8,8 @@ function TaskList(){
 
     return (
         <>
-        <div className="text-center m-3">
-            <ul className="list-group rounded-0 d-inline-flex w-75" onClick={
+        <div className="text-center m-md-3">
+            <ul className="list-group rounded-0 d-inline-flex col-md-9 col-12" onClick={
                 (event)=>{
                     const target = event.target
                     if (target.tagName === "BUTTON"){
